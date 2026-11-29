@@ -1,49 +1,33 @@
-# Banking Transactions & Fraud Analytics
+# Big Data Processing with PySpark
 
 ## Project Overview
-An end-to-end Data Engineering and Business Intelligence project built using PySpark, Databricks, Medallion Architecture, and Microsoft Power BI.
+This project demonstrates big data processing using **PySpark** and **Databricks**. It focuses on working with large datasets, performing data transformations, and applying distributed data processing techniques.
 
 ## Technologies Used
 - Python
 - PySpark
 - Databricks
-- Delta Lake
-- SQL
-- Power BI
+- Apache Spark
 
-## Project Architecture
+## Project Objectives
+- Load and explore datasets using PySpark.
+- Perform data cleaning and transformations.
+- Process data using Spark DataFrames.
+- Apply filtering, grouping, and aggregation.
+- Understand distributed data processing.
 
-### Bronze Layer
-- Ingested raw banking transaction data.
-- Stored raw data as a Delta table.
+## Project Structure
+```text
+Big-Data-Processing-with-PySpark/
+│
+├── databricks/
+│   └── Big_Data_Processing.py
+│
+└── README.md
+```
 
-### Silver Layer
-- Performed data quality checks.
-- Checked null values and duplicate transaction IDs.
-- Cleaned and transformed data types.
-- Removed duplicate records.
-
-### Gold Layer
-- Created business-ready analytical tables.
-- Aggregated transactions by country, currency, payment method, and transaction type.
-- Calculated fraud transactions and fraud rates.
-
-### Power BI Dashboard
-- Total Transactions
-- Total Transaction Amount
-- Fraud Transactions
-- Fraud Rate
-- Transactions by Country
-- Fraud Rate by Country
-- Transactions by Payment Method
-- Monthly Transaction Trends
-- Transactions by Transaction Type
-
-## Project Outcome
-Built an end-to-end analytics pipeline that transforms raw transaction data into business-ready insights and interactive Power BI visualizations.
-
-## Dataset
-Synthetic banking transaction dataset containing 100,000 records.
+## Tools
+This project was developed using Databricks and PySpark.
 
 ## Author
-Data Engineering & Analytics Portfolio Project
+Data Engineering Portfolio Project
